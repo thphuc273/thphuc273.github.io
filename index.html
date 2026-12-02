@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en"><head><script>window.__resources = {"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js": "assets/react-18.3.1.production.min.js", "https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js": "assets/react-dom-18.3.1.production.min.js"};</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nguyen Thien Phuc - AI Engineer in Ho Chi Minh City. Applied AI for fintech: biometrics, OCR, liveness detection, retrieval and LLM pipelines.">
+<link rel="icon" href="assets/avatar-nguyen-thien-phuc.jpg">
+<title>Nguyen Thien Phuc, AI Engineer</title>
+<script src="assets/dc-runtime.js"></script>
+<meta name="hz:slide-selector" content="[data-canvas-width]"><meta name="hz:canvas-width" content="1440"><meta name="hz:canvas-height" content="900"></head>
+<body>
+<x-dc>
+<helmet>
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("assets/inter-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/jetbrains-mono-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxTcwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxPcwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx_cwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx7cwgknk-6nFg.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/jetbrains-mono-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb54C_k3HqUtEw.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPb94C_k3HqUtEw.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("assets/space-grotesk-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0;background:#05060F}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+button:focus-visible,a:focus-visible{outline:2px solid #EEF1FA;outline-offset:3px}
+.fd{font-family:'Space Grotesk','Helvetica Neue',Arial,sans-serif}
+.fm{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+.t-vi{display:none !important}
+[data-lang="vi"] .t-en{display:none !important}
+[data-lang="vi"] .t-vi{display:block !important}
+[data-lang="vi"] span.t-vi{display:inline !important}
+.lang-en{background:#EEF1FA;color:#05060F}
+.lang-vi{background:transparent;color:#EEF1FA}
+[data-lang="vi"] .lang-en{background:transparent;color:#EEF1FA}
+[data-lang="vi"] .lang-vi{background:#EEF1FA;color:#05060F}
+@supports (height:100dvh){.pf-root{height:100dvh !important}}
+.pf-scroller{scroll-behavior:smooth;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.22) transparent}
+[data-scrollmode="snap"] .pf-scroller{scroll-snap-type:y mandatory}
+.pf-sec{scroll-snap-align:start;scroll-snap-stop:always}
+.pf-stars-far{background-image:
+radial-gradient(1.4px 1.4px at 24px 38px,rgba(255,255,255,.7),transparent),
+radial-gradient(1.2px 1.2px at 151px 112px,rgba(255,255,255,.5),transparent),
+radial-gradient(1.2px 1.2px at 88px 197px,rgba(190,215,255,.55),transparent),
+radial-gradient(1.4px 1.4px at 209px 61px,rgba(255,255,255,.45),transparent),
+radial-gradient(1.2px 1.2px at 120px 250px,rgba(205,190,255,.5),transparent),
+radial-gradient(1.2px 1.2px at 31px 170px,rgba(255,255,255,.4),transparent);
+background-size:233px 233px,233px 233px,293px 293px,293px 293px,347px 347px,347px 347px;
+transform:translate3d(0,calc(var(--pf-scroll,0) * -280px),0);will-change:transform}
+.pf-stars-near{background-image:
+radial-gradient(2.2px 2.2px at 263px 347px,rgba(205,190,255,.95),transparent),
+radial-gradient(2px 2px at 47px 311px,#FFFFFF,transparent),
+radial-gradient(2px 2px at 398px 142px,rgba(190,215,255,.9),transparent),
+radial-gradient(1.8px 1.8px at 301px 233px,rgba(255,255,255,.8),transparent),
+radial-gradient(2.4px 2.4px at 150px 60px,rgba(255,255,255,.85),transparent);
+background-size:419px 419px,419px 419px,523px 523px,523px 523px,619px 619px;
+transform:translate3d(0,calc(var(--pf-scroll,0) * -720px),0);will-change:transform}
+.pf-neb-a{transform:translate3d(0,calc(var(--pf-scroll,0) * -520px),0)}
+.pf-neb-b{transform:translate3d(0,calc(var(--pf-scroll,0) * -980px),0)}
+.pf-planet{transform:translate3d(0,calc((1 - var(--pf-scroll,0)) * 560px),0)}
+.pf-progress{transform-origin:0 50%;transform:scaleX(var(--pf-scroll,0))}
+.pf-navlink{color:#B9C0D4;transition:color .3s}
+.pf-navlink:hover,.pf-navlink[aria-current="true"]{color:#EEF1FA}
+.pf-navlink[aria-current="true"]{box-shadow:inset 0 -1px 0 #EEF1FA}
+.pf-dots{display:flex}
+.pf-dot{position:relative;display:flex;align-items:center;justify-content:center;width:40px;height:44px;padding:0;border:0;background:transparent;cursor:pointer}
+.pf-dot-pip{display:block;width:6px;height:6px;transform:rotate(45deg);border:1px solid;transition:width .4s,height .4s,background-color .4s,border-color .4s,box-shadow .4s}
+.pf-dot[data-on="true"] .pf-dot-pip{width:10px;height:10px}
+.pf-dot-label{position:absolute;top:50%;right:100%;white-space:nowrap;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#EEF1FA;opacity:0;transform:translate(8px,-50%);transition:opacity .35s,transform .35s;pointer-events:none}
+.pf-dot:hover .pf-dot-label,.pf-dot:focus-visible .pf-dot-label,.pf-dot[data-on="true"] .pf-dot-label{opacity:1;transform:translate(0,-50%)}
+.pf-row{transition:background-color .3s}
+.pf-row:hover{background:rgba(255,255,255,.045)}
+.pf-row-arrow{transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.pf-row:hover .pf-row-arrow{transform:translateX(6px)}
+.rv{transition:opacity .75s ease,transform 1s cubic-bezier(.16,1,.3,1),filter .75s ease}
+.d1{transition-delay:.05s}
+.d2{transition-delay:.13s}
+.d3{transition-delay:.21s}
+.d4{transition-delay:.29s}
+.d5{transition-delay:.37s}
+.d6{transition-delay:.45s}
+[data-inview="false"] .rv{opacity:0;transform:translate3d(0,44px,0);filter:blur(6px);transition-duration:.35s;transition-delay:0s !important}
+[data-inview="false"] .rv-l{transform:translate3d(-56px,0,0)}
+[data-inview="false"] .rv-r{transform:translate3d(56px,0,0)}
+[data-inview="false"] .rv-s{transform:scale(.94)}
+@keyframes pf-rise{
+from{opacity:0;transform:translate3d(0,36px,0);filter:blur(8px)}
+}
+@keyframes pf-pop{
+from{opacity:0;transform:scale(.88)}
+}
+@keyframes orbit{
+to{transform:rotate(360deg)}
+}
+@keyframes pf-cue{
+0%{transform:translateY(0);opacity:1}
+70%{transform:translateY(12px);opacity:0}
+100%{transform:translateY(12px);opacity:0}
+}
+.intro{animation:pf-rise 1.1s cubic-bezier(.16,1,.3,1) backwards}
+.intro-s{animation:pf-pop 1.3s cubic-bezier(.16,1,.3,1) backwards}
+.i1{animation-delay:.1s}
+.i2{animation-delay:.22s}
+.i3{animation-delay:.34s}
+.i4{animation-delay:.46s}
+.i5{animation-delay:.58s}
+.i6{animation-delay:.7s}
+.spin-a{animation:orbit 64s linear infinite}
+.spin-b{animation:orbit 40s linear infinite reverse}
+.pf-cue-dot{animation:pf-cue 1.8s ease-in-out infinite}
+@media (max-width:1099px){
+.pf-dots{display:none}
+}
+@media (max-width:760px){
+.pf-navlinks{display:none !important}
+[data-scrollmode="snap"] .pf-scroller{scroll-snap-type:y proximity}
+}
+@media (max-height:680px){
+[data-scrollmode="snap"] .pf-scroller{scroll-snap-type:y proximity}
+}
+@media (prefers-reduced-motion:reduce){
+.pf-scroller{scroll-behavior:auto}
+.rv,.intro,.intro-s{transition:none !important;animation:none !important}
+[data-inview="false"] .rv{opacity:1 !important;transform:none !important;filter:none !important}
+.pf-stars-far,.pf-stars-near,.pf-neb-a,.pf-neb-b{transform:none !important}
+.pf-planet{transform:none !important}
+.spin-a,.spin-b,.pf-cue-dot{animation:none}
+}
+</style>
+</helmet>
+<div data-pf-root="" class="pf-root" data-lang="{{ lang }}" data-scrollmode="{{ scrollMode }}" style="position:relative; height:100vh; overflow:hidden; background:#05060F; color:#EEF1FA; font-family:'Inter', 'Helvetica Neue', Arial, sans-serif; font-size:16px; line-height:1.6" data-canvas-width="1440" data-canvas-height="900" data-document-role="page" data-label="Portfolio (EN / VI)">
+
+<div aria-hidden="true" style="position:absolute; top:0; right:0; bottom:0; left:0; overflow:hidden; pointer-events:none">
+<div class="pf-stars-far" style="position:absolute; top:0; right:0; left:0; height:calc(100% + 760px)"></div>
+<div class="pf-stars-near" style="position:absolute; top:0; right:0; left:0; height:calc(100% + 760px)"></div>
+<div class="pf-neb-a" style="position:absolute; top:-220px; right:-260px; width:980px; height:980px; background:radial-gradient(closest-side, rgba(124,92,255,0.30), rgba(124,92,255,0.07) 60%, transparent)"></div>
+<div class="pf-neb-b" style="position:absolute; top:46%; left:-380px; width:860px; height:860px; background:radial-gradient(closest-side, rgba(40,150,255,0.18), transparent)"></div>
+<div class="pf-planet" style="position:absolute; left:50%; bottom:-1580px; width:3600px; height:1800px; margin-left:-1800px; border:1px solid rgba(255,255,255,0.22); border-radius:50%; background:radial-gradient(ellipse at 50% 0%, #11153C 0%, #070919 22%); box-shadow:0 -28px 90px rgba(92,140,255,0.22)"></div>
+</div>
+
+<div data-pf-scroller="" class="pf-scroller" ref="{{ scrollerRef }}" sc-camel-on-scroll="{{ onScroll }}" style="position:absolute; top:0; right:0; bottom:0; left:0; overflow-x:hidden; overflow-y:auto">
+
+<section id="top" class="pf-sec" data-snap-index="0" data-inview="{{ inview.s0 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 36px">
+<div style="display:flex; flex-direction:column; gap:40px; box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:40px 56px">
+<div style="flex:999 1 520px; min-width:0">
+<div class="fm rv intro i1 d1" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">
+<span style="display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border:1px solid {{accentLine}}; background:{{accentSoft}}; color:{{accent}}"><span aria-hidden="true" style="width:6px; height:6px; border-radius:50%; background:{{accent}}; box-shadow:0 0 10px {{accent}}"></span>AI Engineer</span>
+<span><span class="t-en">Ho Chi Minh City</span><span class="t-vi" lang="vi">TP. Hồ Chí Minh</span> · 10.82° N, 106.63° E</span>
+</div>
+<h1 class="fd t-en rv intro i2 d2" style="margin:26px 0 0; font-size:clamp(38px, 4.6vw, 64px); line-height:1.04; font-weight:700; letter-spacing:-0.035em; text-wrap:balance">Launching reliable, <span style="white-space:nowrap">fraud-resistant</span> AI <span style="color:{{accent}}; text-shadow:0 0 36px {{accentGlow}}">into production.</span></h1>
+<h1 class="fd t-vi rv intro i2 d2" lang="vi" style="margin:26px 0 0; font-size:clamp(36px, 4.2vw, 60px); line-height:1.16; font-weight:700; letter-spacing:-0.03em; text-wrap:balance">Đưa AI đáng tin cậy, chống gian lận <span style="color:{{accent}}; text-shadow:0 0 36px {{accentGlow}}">lên production.</span></h1>
+<p class="t-en rv intro i3 d3" style="margin:22px 0 0; max-width:660px; font-size:17px; line-height:1.65; color:#B9C0D4; text-wrap:pretty">I’m Nguyen Thien Phuc, an AI Engineer in Ho Chi Minh City. I ship applied-AI systems in fintech: on-device biometric recognition in production, in-house OCR and liveness detection prototyped for eKYC, and retrieval / LLM pipelines.</p>
+<p class="t-vi rv intro i3 d3" lang="vi" style="margin:22px 0 0; max-width:660px; font-size:17px; line-height:1.65; color:#B9C0D4; text-wrap:pretty">Tôi là Nguyen Thien Phuc, AI Engineer tại TP. Hồ Chí Minh. Tôi xây dựng các hệ thống AI ứng dụng trong fintech: nhận diện sinh trắc học chạy trên thiết bị đã lên production, OCR và phát hiện liveness tự phát triển cho eKYC, cùng các pipeline retrieval / LLM.</p>
+<div class="rv intro i4 d4" style="display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:28px">
+<a href="mailto:thphuc27.working@gmail.com" class="fm" style="display:flex; align-items:center; gap:10px; min-height:52px; padding:0 24px; border-radius:3px; background:{{accent}}; box-shadow:0 0 28px {{accentGlow}}; color:#05060F; font-size:13px; font-weight:500; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none"><span class="t-en">Email me</span><span class="t-vi" lang="vi">Gửi email</span><svg aria-hidden="true" width="14" height="14" sc-camel-view-box="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h10M8 3l4 4-4 4"></path></svg></a>
+<a href="https://www.linkedin.com/in/phuc273/" class="fm" style="display:flex; align-items:center; gap:8px; min-height:52px; padding:0 18px; border:1px solid rgba(255,255,255,0.28); border-radius:3px; font-size:13px; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none; color:#EEF1FA">LinkedIn<svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M4 3h5v5"></path></svg></a>
+<a href="https://github.com/thphuc273" class="fm" style="display:flex; align-items:center; gap:8px; min-height:52px; padding:0 18px; border:1px solid rgba(255,255,255,0.28); border-radius:3px; font-size:13px; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none; color:#EEF1FA">GitHub<svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M4 3h5v5"></path></svg></a>
+</div>
+<button type="button" sc-camel-on-click="{{ go.s1 }}" class="fm rv intro i5 d5" style="display:flex; align-items:center; gap:14px; min-height:44px; margin-top:28px; padding:0; border:0; background:transparent; color:#B9C0D4; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; cursor:pointer">
+<span aria-hidden="true" style="position:relative; display:block; box-sizing:border-box; width:22px; height:34px; border:1px solid rgba(255,255,255,0.45); border-radius:11px"><span class="pf-cue-dot" style="position:absolute; top:7px; left:50%; width:3px; height:7px; margin-left:-1.5px; border-radius:2px; background:{{accent}}"></span></span>
+<span><span class="t-en">Scroll to explore</span><span class="t-vi" lang="vi">Cuộn để khám phá</span></span>
+</button>
+</div>
+<figure class="rv rv-s intro-s i3 d3" style="flex:0 1 400px; min-width:0; margin:0 auto">
+<div style="position:relative; width:100%; aspect-ratio:1 / 1">
+<div aria-hidden="true" class="spin-a" style="position:absolute; top:0; left:0; box-sizing:border-box; width:100%; height:100%; border:1px solid rgba(255,255,255,0.16); border-radius:50%"><span style="position:absolute; top:-6px; left:50%; width:10px; height:10px; margin-left:-5px; border-radius:50%; background:{{accent}}; box-shadow:0 0 18px {{accent}}"></span></div>
+<div aria-hidden="true" class="spin-b" style="position:absolute; top:11%; left:11%; box-sizing:border-box; width:78%; height:78%; border:1px dashed rgba(255,255,255,0.22); border-radius:50%"><span style="position:absolute; bottom:-5px; left:50%; width:8px; height:8px; margin-left:-4px; border-radius:50%; background:#A78BFF; box-shadow:0 0 16px #A78BFF"></span></div>
+<div aria-hidden="true" style="position:absolute; top:21%; left:21%; box-sizing:border-box; width:58%; height:58%; border:1px solid rgba(255,255,255,0.2); border-radius:50%"></div>
+<img src="assets/avatar-nguyen-thien-phuc.jpg" alt="Portrait of Nguyen Thien Phuc" style="position:absolute; top:25%; left:25%; width:50%; height:50%; border-radius:50%; object-fit:cover; object-position:50% 20%; background:#FFFFFF; box-shadow:0 0 0 1px rgba(255,255,255,0.4), 0 0 64px {{accentGlow}}">
+</div>
+<figcaption class="fm" style="display:flex; flex-wrap:wrap; justify-content:center; gap:6px 22px; margin-top:16px; font-size:11.5px; letter-spacing:0.06em; text-transform:uppercase; color:#B9C0D4">
+<span style="display:inline-flex; align-items:center; gap:8px"><span aria-hidden="true" style="width:8px; height:8px; border-radius:50%; background:{{accent}}"></span><span class="t-en">Vision &amp; biometrics</span><span class="t-vi" lang="vi">Thị giác máy tính &amp; sinh trắc học</span></span>
+<span style="display:inline-flex; align-items:center; gap:8px"><span aria-hidden="true" style="width:8px; height:8px; border-radius:50%; background:#A78BFF"></span>LLM &amp; retrieval</span>
+</figcaption>
+</figure>
+</div>
+<div aria-label="At a glance" class="rv intro i6 d6" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap:1px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.12)">
+<div style="padding:16px 22px 18px; background:#090B1A">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Now</span><span class="t-vi" lang="vi">Hiện tại</span></div>
+<div style="margin-top:6px; font-size:16px; line-height:1.5"><span class="t-en">AI Engineer at FinOS Technology Vietnam – Sovico Group, since 10/2025.</span><span class="t-vi" lang="vi">AI Engineer tại FinOS Technology Vietnam – Sovico Group, từ 10/2025.</span></div>
+</div>
+<div style="padding:16px 22px 18px; background:#090B1A">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Focus</span><span class="t-vi" lang="vi">Trọng tâm</span></div>
+<div style="margin-top:6px; font-size:16px; line-height:1.5"><span class="t-en">Search and retrieval, LLM applications, and anti-fraud for payments and financial products.</span><span class="t-vi" lang="vi">Tìm kiếm và retrieval, ứng dụng LLM, chống gian lận cho thanh toán và sản phẩm tài chính.</span></div>
+</div>
+<div style="padding:16px 22px 18px; background:#090B1A">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Education</span><span class="t-vi" lang="vi">Học vấn</span></div>
+<div style="margin-top:6px; font-size:16px; line-height:1.5"><span class="t-en">Bachelor’s in Information Technology, VNUHCM – University of Science, 2020–2024.</span><span class="t-vi" lang="vi">Cử nhân Công nghệ Thông tin, Trường ĐH Khoa học Tự nhiên – ĐHQG-HCM, 2020–2024.</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="focus" class="pf-sec" data-snap-index="1" data-inview="{{ inview.s1 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 56px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:{{accent}}">01 / <span class="t-en">What I do</span><span class="t-vi" lang="vi">Chuyên môn</span></div>
+<h2 class="fd t-en rv d2" style="margin:12px 0 0; font-size:clamp(30px, 3.6vw, 52px); line-height:1.06; font-weight:700; letter-spacing:-0.03em; text-wrap:balance">Two tracks, one production mindset.</h2>
+<h2 class="fd t-vi rv d2" lang="vi" style="margin:12px 0 0; font-size:clamp(28px, 3.4vw, 48px); line-height:1.16; font-weight:700; letter-spacing:-0.025em; text-wrap:balance">Hai mảng chuyên môn, một tư duy production.</h2>
+<div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap:24px; margin-top:36px">
+<div class="rv d3" style="position:relative; padding:24px 24px 4px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.78)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid {{accent}}; border-left:1px solid {{accent}}"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid {{accent}}; border-bottom:1px solid {{accent}}"></span>
+<div class="fm" style="display:flex; align-items:center; gap:10px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:{{accent}}"><span aria-hidden="true" style="width:8px; height:8px; border-radius:50%; background:{{accent}}; box-shadow:0 0 12px {{accent}}"></span><span class="t-en">Track A</span><span class="t-vi" lang="vi">Mảng A</span></div>
+<h3 class="fd" style="margin:12px 0 0; font-size:24px; line-height:1.2; font-weight:700; letter-spacing:-0.02em"><span class="t-en">Vision &amp; biometrics</span><span class="t-vi" lang="vi">Thị giác máy tính &amp; sinh trắc học</span></h3>
+<p style="margin:8px 0 0; color:#B9C0D4"><span class="t-en">Recognition that runs on the device itself, tuned against false-accept and false-reject trade-offs.</span><span class="t-vi" lang="vi">Nhận diện chạy ngay trên thiết bị, tinh chỉnh theo đánh đổi false-accept và false-reject.</span></p>
+<ul style="list-style:none; margin:16px 0 0; padding:0">
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">On-device face recognition with 1:N vector search</span><span class="t-vi" lang="vi">Nhận diện khuôn mặt trên thiết bị với tìm kiếm vector 1:N</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">OCR for Vietnam Citizen ID cards, 2021 and 2024 formats</span><span class="t-vi" lang="vi">OCR cho Căn cước công dân 2021 và thẻ Căn cước 2024</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Face liveness detection (anti-spoofing)</span><span class="t-vi" lang="vi">Phát hiện liveness khuôn mặt (anti-spoofing)</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Document quality checks</span><span class="t-vi" lang="vi">Kiểm tra chất lượng giấy tờ</span></li>
+</ul>
+<div class="fm" style="display:flex; flex-wrap:wrap; align-items:center; gap:0 14px; border-top:1px solid rgba(255,255,255,0.12); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#8D96B0"><span><span class="t-en">Shown in</span><span class="t-vi" lang="vi">Thể hiện qua</span></span><a href="#guardian-bus" sc-camel-on-click="{{ go.s3 }}" style="display:flex; align-items:center; min-height:44px; color:#EEF1FA">Guardian Bus</a><a href="#ekyc" sc-camel-on-click="{{ go.s6 }}" style="display:flex; align-items:center; min-height:44px; color:#EEF1FA">eKYC Platform</a></div>
+</div>
+<div class="rv d4" style="position:relative; padding:24px 24px 4px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.78)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid #A78BFF; border-left:1px solid #A78BFF"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid #A78BFF; border-bottom:1px solid #A78BFF"></span>
+<div class="fm" style="display:flex; align-items:center; gap:10px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#A78BFF"><span aria-hidden="true" style="width:8px; height:8px; border-radius:50%; background:#A78BFF; box-shadow:0 0 12px #A78BFF"></span><span class="t-en">Track B</span><span class="t-vi" lang="vi">Mảng B</span></div>
+<h3 class="fd" style="margin:12px 0 0; font-size:24px; line-height:1.2; font-weight:700; letter-spacing:-0.02em">LLM &amp; retrieval</h3>
+<p style="margin:8px 0 0; color:#B9C0D4"><span class="t-en">Retrieval and LLM pipelines with structured output, evaluation, and cost kept under control.</span><span class="t-vi" lang="vi">Pipeline retrieval và LLM có structured output, có đánh giá và kiểm soát được chi phí.</span></p>
+<ul style="list-style:none; margin:16px 0 0; padding:0">
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Hybrid retrieval: BM25 + embeddings, fused with RRF</span><span class="t-vi" lang="vi">Hybrid retrieval: BM25 + embedding, hợp nhất bằng RRF</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Learning-to-rank reranking with LightGBM</span><span class="t-vi" lang="vi">Rerank learning-to-rank bằng LightGBM</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Tool calling, structured output, schema validation</span><span class="t-vi" lang="vi">Tool calling, structured output, kiểm tra schema</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Evaluation: nDCG@k, MRR, faithfulness, LLM-as-judge</span><span class="t-vi" lang="vi">Đánh giá: nDCG@k, MRR, faithfulness, LLM-as-judge</span></li>
+</ul>
+<div class="fm" style="display:flex; flex-wrap:wrap; align-items:center; gap:0 14px; border-top:1px solid rgba(255,255,255,0.12); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#8D96B0"><span><span class="t-en">Shown in</span><span class="t-vi" lang="vi">Thể hiện qua</span></span><a href="#hireflow" sc-camel-on-click="{{ go.s4 }}" style="display:flex; align-items:center; min-height:44px; color:#EEF1FA">HireFlow</a><a href="#smart-attendance" sc-camel-on-click="{{ go.s5 }}" style="display:flex; align-items:center; min-height:44px; color:#EEF1FA">Smart Attendance</a></div>
+</div>
+<div class="rv d5" style="position:relative; padding:24px 24px 4px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.78)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid #EEF1FA; border-left:1px solid #EEF1FA"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid #EEF1FA; border-bottom:1px solid #EEF1FA"></span>
+<div class="fm" style="display:flex; align-items:center; gap:10px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span aria-hidden="true" style="width:8px; height:8px; border-radius:50%; background:#EEF1FA"></span><span class="t-en">Underneath both</span><span class="t-vi" lang="vi">Nền tảng chung</span></div>
+<h3 class="fd" style="margin:12px 0 0; font-size:24px; line-height:1.2; font-weight:700; letter-spacing:-0.02em"><span class="t-en">Production engineering</span><span class="t-vi" lang="vi">Kỹ thuật phần mềm cho production</span></h3>
+<p style="margin:8px 0 0; color:#B9C0D4"><span class="t-en">The software engineering underneath: services, data, and anti-fraud built to scale.</span><span class="t-vi" lang="vi">Phần kỹ thuật phần mềm bên dưới: dịch vụ, dữ liệu và chống gian lận, xây để mở rộng được.</span></p>
+<ul style="list-style:none; margin:16px 0 0; padding:0">
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">gRPC inference services; FastAPI and NestJS backends</span><span class="t-vi" lang="vi">Dịch vụ inference gRPC; backend FastAPI và NestJS</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">PostgreSQL partitioning, Redis caching, background jobs</span><span class="t-vi" lang="vi">Phân vùng PostgreSQL, cache Redis, job nền</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Anti-fraud signals, Trust Score, immutable audit logs</span><span class="t-vi" lang="vi">Tín hiệu chống gian lận, Trust Score, audit log bất biến</span></li>
+<li style="padding:10px 0; border-top:1px solid rgba(255,255,255,0.12); line-height:1.45"><span class="t-en">Docker, Linux, GPU servers, offline-first deployment</span><span class="t-vi" lang="vi">Docker, Linux, máy chủ GPU, triển khai offline-first</span></li>
+</ul>
+<div class="fm" style="display:flex; flex-wrap:wrap; align-items:center; gap:0 14px; border-top:1px solid rgba(255,255,255,0.12); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:#8D96B0"><span><span class="t-en">Shown in</span><span class="t-vi" lang="vi">Thể hiện qua</span></span><a href="#work" sc-camel-on-click="{{ go.s2 }}" style="display:flex; align-items:center; min-height:44px; color:#EEF1FA"><span class="t-en">All four projects</span><span class="t-vi" lang="vi">Cả bốn dự án</span></a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="work" class="pf-sec" data-snap-index="2" data-inview="{{ inview.s2 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 56px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:{{accent}}">02 / <span class="t-en">Selected work</span><span class="t-vi" lang="vi">Dự án tiêu biểu</span></div>
+<h2 class="fd t-en rv d2" style="margin:12px 0 0; font-size:clamp(34px, 4.6vw, 66px); line-height:1.02; font-weight:700; letter-spacing:-0.035em; text-wrap:balance">Four systems, built end to end.</h2>
+<h2 class="fd t-vi rv d2" lang="vi" style="margin:12px 0 0; font-size:clamp(32px, 4.2vw, 60px); line-height:1.14; font-weight:700; letter-spacing:-0.03em; text-wrap:balance">Bốn hệ thống, xây dựng từ đầu đến cuối.</h2>
+<p class="rv d3" style="margin:14px 0 0; max-width:640px; font-size:17px; color:#B9C0D4"><span class="t-en">Three built at FinOS Technology Vietnam (Sovico Group) and one personal project.</span><span class="t-vi" lang="vi">Ba dự án tại FinOS Technology Vietnam (Sovico Group) và một dự án cá nhân.</span></p>
+<ol style="list-style:none; margin:40px 0 0; padding:0; border-bottom:1px solid rgba(255,255,255,0.14)">
+<li class="rv d3"><a href="#guardian-bus" sc-camel-on-click="{{ go.s3 }}" class="pf-row" style="display:grid; grid-template-columns:64px minmax(0, 1fr) 24px; align-items:center; gap:8px 24px; padding:20px 12px; border-top:1px solid rgba(255,255,255,0.14); text-decoration:none; color:#EEF1FA">
+<span class="fd" style="font-size:28px; font-weight:700; letter-spacing:-0.03em; color:{{accent}}">01</span>
+<span style="display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 24px; min-width:0"><span class="fd" style="font-size:clamp(22px, 2.3vw, 32px); line-height:1.15; font-weight:700; letter-spacing:-0.02em">Guardian Bus</span><span class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Vision &amp; biometrics · In production</span><span class="t-vi" lang="vi">Thị giác máy tính · Đang vận hành production</span></span></span>
+<svg class="pf-row-arrow" aria-hidden="true" width="20" height="20" sc-camel-view-box="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14M12 5l5 5-5 5"></path></svg>
+</a></li>
+<li class="rv d4"><a href="#hireflow" sc-camel-on-click="{{ go.s4 }}" class="pf-row" style="display:grid; grid-template-columns:64px minmax(0, 1fr) 24px; align-items:center; gap:8px 24px; padding:20px 12px; border-top:1px solid rgba(255,255,255,0.14); text-decoration:none; color:#EEF1FA">
+<span class="fd" style="font-size:28px; font-weight:700; letter-spacing:-0.03em; color:#A78BFF">02</span>
+<span style="display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 24px; min-width:0"><span class="fd" style="font-size:clamp(22px, 2.3vw, 32px); line-height:1.15; font-weight:700; letter-spacing:-0.02em">HireFlow</span><span class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">LLM &amp; retrieval · Personal project</span><span class="t-vi" lang="vi">LLM &amp; retrieval · Dự án cá nhân</span></span></span>
+<svg class="pf-row-arrow" aria-hidden="true" width="20" height="20" sc-camel-view-box="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14M12 5l5 5-5 5"></path></svg>
+</a></li>
+<li class="rv d5"><a href="#smart-attendance" sc-camel-on-click="{{ go.s5 }}" class="pf-row" style="display:grid; grid-template-columns:64px minmax(0, 1fr) 24px; align-items:center; gap:8px 24px; padding:20px 12px; border-top:1px solid rgba(255,255,255,0.14); text-decoration:none; color:#EEF1FA">
+<span class="fd" style="font-size:28px; font-weight:700; letter-spacing:-0.03em; color:#A78BFF">03</span>
+<span style="display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 24px; min-width:0"><span class="fd" style="font-size:clamp(22px, 2.3vw, 32px); line-height:1.15; font-weight:700; letter-spacing:-0.02em">Smart Attendance</span><span class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">LLM &amp; anti-fraud · Live in production</span><span class="t-vi" lang="vi">LLM &amp; chống gian lận · Đã lên production</span></span></span>
+<svg class="pf-row-arrow" aria-hidden="true" width="20" height="20" sc-camel-view-box="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14M12 5l5 5-5 5"></path></svg>
+</a></li>
+<li class="rv d6"><a href="#ekyc" sc-camel-on-click="{{ go.s6 }}" class="pf-row" style="display:grid; grid-template-columns:64px minmax(0, 1fr) 24px; align-items:center; gap:8px 24px; padding:20px 12px; border-top:1px solid rgba(255,255,255,0.14); text-decoration:none; color:#EEF1FA">
+<span class="fd" style="font-size:28px; font-weight:700; letter-spacing:-0.03em; color:{{accent}}">04</span>
+<span style="display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 24px; min-width:0"><span class="fd" style="font-size:clamp(22px, 2.3vw, 32px); line-height:1.15; font-weight:700; letter-spacing:-0.02em">Enterprise eKYC Platform</span><span class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Vision &amp; biometrics · Proof of concept</span><span class="t-vi" lang="vi">Thị giác máy tính · Proof of concept</span></span></span>
+<svg class="pf-row-arrow" aria-hidden="true" width="20" height="20" sc-camel-view-box="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14M12 5l5 5-5 5"></path></svg>
+</a></li>
+</ol>
+</div>
+</section>
+
+<section id="guardian-bus" class="pf-sec" data-snap-index="3" data-inview="{{ inview.s3 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 48px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 24px; margin-bottom:14px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span><span style="color:{{accent}}">02 /</span> <span class="t-en">Selected work</span><span class="t-vi" lang="vi">Dự án tiêu biểu</span></span><span>01 / 04</span></div>
+<article class="rv rv-s d1" style="position:relative; display:flex; flex-wrap:wrap; gap:28px 48px; padding:28px 30px 32px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.8)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid {{accent}}; border-left:1px solid {{accent}}"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid {{accent}}; border-bottom:1px solid {{accent}}"></span>
+<div class="rv rv-l d3" style="flex:1 1 230px; min-width:0">
+<div class="fd" style="font-size:60px; line-height:0.9; font-weight:700; letter-spacing:-0.04em; color:{{accent}}; text-shadow:0 0 40px {{accentGlow}}">01</div>
+<dl style="display:grid; gap:12px; margin:20px 0 0">
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Context</span><span class="t-vi" lang="vi">Bối cảnh</span></dt><dd style="margin:4px 0 0; font-size:15px; line-height:1.45">FinOS Technology Vietnam – Sovico Group<br><span class="t-en">Module of Guardian Suite</span><span class="t-vi" lang="vi">Module của Guardian Suite</span></dd></div>
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Stack</span><span class="t-vi" lang="vi">Công nghệ</span></dt><dd style="margin:8px 0 0"><ul style="list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin:0; padding:0"><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Python</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">PyTorch</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">OpenCV</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Docker</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Linux</li></ul></dd></div>
+</dl>
+<div class="fm" style="margin-top:20px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">Pipeline</div>
+<ol style="list-style:none; display:grid; gap:11px; margin:12px 0 0 5px; padding:2px 0; border-left:1px solid rgba(255,255,255,0.18)">
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Enrollment</span><span class="t-vi" lang="vi">Đăng ký học sinh</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Face embeddings</span><span class="t-vi" lang="vi">Face embedding</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Per-vehicle gallery</span><span class="t-vi" lang="vi">Gallery theo từng xe</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">1:N match on the kiosk</span><span class="t-vi" lang="vi">So khớp 1:N trên kiosk</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:{{accent}}"></span><span><span class="t-en">Fallback: card, teacher</span><span class="t-vi" lang="vi">Fallback: thẻ, giáo viên</span></span></li>
+</ol>
+</div>
+<div style="flex:999 1 520px; min-width:0">
+<div class="rv d2">
+<div class="fm" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase"><span style="color:{{accent}}"><span class="t-en">Vision &amp; biometrics</span><span class="t-vi" lang="vi">Thị giác máy tính &amp; sinh trắc học</span></span><span style="display:inline-flex; align-items:center; gap:8px; padding:4px 10px; border:1px solid rgba(255,255,255,0.22); color:#EEF1FA"><span aria-hidden="true" style="width:6px; height:6px; border-radius:50%; background:{{accent}}; box-shadow:0 0 8px {{accent}}"></span><span class="t-en">In production</span><span class="t-vi" lang="vi">Đang vận hành production</span></span></div>
+<h3 class="fd" style="margin:12px 0 0; font-size:clamp(28px, 2.9vw, 40px); line-height:1.08; font-weight:700; letter-spacing:-0.03em">Guardian Bus</h3>
+<p style="margin:8px 0 0; max-width:760px; font-size:17px; line-height:1.5; color:#B9C0D4; text-wrap:pretty"><span class="t-en">Face-and-card attendance that runs fully offline on the school bus.</span><span class="t-vi" lang="vi">Điểm danh bằng khuôn mặt và thẻ, chạy hoàn toàn offline trên xe đưa đón học sinh.</span></p>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:24px 40px; margin-top:24px">
+<div class="rv d3" style="flex:3 1 360px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">What I built</span><span class="t-vi" lang="vi">Tôi đã xây dựng</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">End-to-end attendance workflows, from problem definition to production rollout, combining face and card recognition to verify that each student boards the correct route and bus.</span><span class="t-vi" lang="vi">Quy trình điểm danh end-to-end, từ xác định bài toán đến rollout production, kết hợp nhận diện khuôn mặt và thẻ để xác minh học sinh lên đúng tuyến, đúng xe.</span></li>
+<li><span class="t-en">An enrollment and matching pipeline: face embeddings from a deep metric-learning model, indexed in a per-vehicle gallery for 1:N nearest-neighbor search, fully offline on an Android kiosk with device binding.</span><span class="t-vi" lang="vi">Pipeline đăng ký và so khớp: face embedding từ mô hình deep metric learning, lập chỉ mục theo gallery của từng xe để tìm kiếm 1:N nearest-neighbor, chạy hoàn toàn offline trên kiosk Android có device binding.</span></li>
+<li><span class="t-en">Similarity thresholds tuned against false-accept / false-reject trade-offs, and on-device latency optimized.</span><span class="t-vi" lang="vi">Tinh chỉnh ngưỡng tương đồng theo đánh đổi false-accept / false-reject và tối ưu độ trễ trên thiết bị.</span></li>
+<li><span class="t-en">Face matching and card verification exposed as gRPC backend services for integration with the wider platform.</span><span class="t-vi" lang="vi">So khớp khuôn mặt và xác thực thẻ được cung cấp dưới dạng dịch vụ gRPC để tích hợp với nền tảng chung.</span></li>
+<li><span class="t-en">Multi-stage validation and fallback: low-confidence matches escalate to a card check or teacher confirmation instead of failing outright.</span><span class="t-vi" lang="vi">Kiểm tra nhiều tầng kèm fallback: kết quả có độ tin cậy thấp được chuyển sang kiểm tra thẻ hoặc giáo viên xác nhận thay vì báo lỗi ngay.</span></li>
+</ul>
+</div>
+<div class="rv d4" style="flex:2 1 260px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">Outcome</span><span class="t-vi" lang="vi">Kết quả</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">A production, offline-first system on real fleet hardware that prevents children from being left behind on the bus.</span><span class="t-vi" lang="vi">Hệ thống production, offline-first, chạy trên phần cứng thực tế của đội xe, ngăn việc học sinh bị bỏ quên trên xe.</span></li>
+<li><span class="t-en">Shipped as one module of a product suite covered by a strategic partnership contract with the Victoria School System.</span><span class="t-vi" lang="vi">Vận hành như một module của bộ sản phẩm thuộc hợp đồng hợp tác chiến lược với Victoria School System.</span></li>
+<li><span class="t-en">Near-zero omission probability through a 5-layer defense: face recognition, cards, accompanying teachers, seat / PIR sensors, and gate attendance cross-checking.</span><span class="t-vi" lang="vi">Xác suất bỏ sót gần như bằng không nhờ 5 lớp phòng vệ: nhận diện khuôn mặt, thẻ, giáo viên đi kèm, cảm biến ghế / PIR và đối soát điểm danh tại cổng.</span></li>
+</ul>
+<a href="https://www.linkedin.com/posts/galaxyecosystem-galaxyholdings-finos-ugcPost-7506273773319520256-DnN5/" class="fm" style="display:inline-flex; align-items:center; gap:6px; min-height:44px; margin-top:6px; font-size:12.5px; letter-spacing:0.06em; text-transform:uppercase; color:{{accent}}"><span class="t-en">Official announcement</span><span class="t-vi" lang="vi">Thông báo chính thức</span><svg aria-hidden="true" width="12" height="12" sc-camel-view-box="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9L9 3M4 3h5v5"></path></svg></a>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="hireflow" class="pf-sec" data-snap-index="4" data-inview="{{ inview.s4 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 48px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 24px; margin-bottom:14px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span><span style="color:{{accent}}">02 /</span> <span class="t-en">Selected work</span><span class="t-vi" lang="vi">Dự án tiêu biểu</span></span><span>02 / 04</span></div>
+<article class="rv rv-s d1" style="position:relative; display:flex; flex-wrap:wrap; gap:28px 48px; padding:28px 30px 32px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.8)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid #A78BFF; border-left:1px solid #A78BFF"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid #A78BFF; border-bottom:1px solid #A78BFF"></span>
+<div class="rv rv-l d3" style="flex:1 1 230px; min-width:0">
+<div class="fd" style="font-size:60px; line-height:0.9; font-weight:700; letter-spacing:-0.04em; color:#A78BFF; text-shadow:0 0 40px rgba(167,139,255,0.45)">02</div>
+<dl style="display:grid; gap:12px; margin:20px 0 0">
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Context</span><span class="t-vi" lang="vi">Bối cảnh</span></dt><dd style="margin:4px 0 0; font-size:15px; line-height:1.45"><span class="t-en">Personal project</span><span class="t-vi" lang="vi">Dự án cá nhân</span><br><span class="t-en">03/2026 – Present</span><span class="t-vi" lang="vi">03/2026 – Hiện tại</span></dd></div>
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Stack</span><span class="t-vi" lang="vi">Công nghệ</span></dt><dd style="margin:8px 0 0"><ul style="list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin:0; padding:0"><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Python</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">FastAPI</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">PostgreSQL</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">LiteLLM</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Langfuse</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Docker</li></ul></dd></div>
+</dl>
+<div class="fm" style="margin-top:20px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">Pipeline</div>
+<ol style="list-style:none; display:grid; gap:11px; margin:12px 0 0 5px; padding:2px 0; border-left:1px solid rgba(255,255,255,0.18)">
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Resume parsing</span><span class="t-vi" lang="vi">Phân tích CV</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">BM25 + embeddings</span><span class="t-vi" lang="vi">BM25 + embedding</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">RRF fusion</span><span class="t-vi" lang="vi">Hợp nhất RRF</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">LightGBM reranker</span><span class="t-vi" lang="vi">Rerank LightGBM</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">LLM screening, top-ranked</span><span class="t-vi" lang="vi">LLM sàng lọc nhóm đầu</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#A78BFF"></span><span><span class="t-en">Recruiter feedback loop</span><span class="t-vi" lang="vi">Phản hồi từ nhà tuyển dụng</span></span></li>
+</ol>
+</div>
+<div style="flex:999 1 520px; min-width:0">
+<div class="rv d2">
+<div class="fm" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase"><span style="color:#A78BFF">LLM &amp; retrieval</span><span style="display:inline-flex; align-items:center; gap:8px; padding:4px 10px; border:1px solid rgba(255,255,255,0.22); color:#EEF1FA"><span aria-hidden="true" style="width:6px; height:6px; border-radius:50%; background:#A78BFF; box-shadow:0 0 8px #A78BFF"></span><span class="t-en">Personal project</span><span class="t-vi" lang="vi">Dự án cá nhân</span></span></div>
+<h3 class="fd" style="margin:12px 0 0; font-size:clamp(28px, 2.9vw, 40px); line-height:1.08; font-weight:700; letter-spacing:-0.03em">HireFlow</h3>
+<p style="margin:8px 0 0; max-width:760px; font-size:17px; line-height:1.5; color:#B9C0D4; text-wrap:pretty"><span class="t-en">An AI recruitment platform where every candidate–job fit score cites its evidence from the resume.</span><span class="t-vi" lang="vi">Nền tảng tuyển dụng dùng AI, trong đó mỗi điểm phù hợp ứng viên–công việc đều trích bằng chứng từ CV.</span></p>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:24px 40px; margin-top:24px">
+<div class="rv d3" style="flex:3 1 360px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">What I built</span><span class="t-vi" lang="vi">Tôi đã xây dựng</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">A modular LLM pipeline (orchestration, task-specific agents and tools, validation and feedback) with structured output, tool calling, schema validation and fallback logic.</span><span class="t-vi" lang="vi">Pipeline LLM dạng module (điều phối, agent và tool theo tác vụ, kiểm tra và phản hồi) với structured output, tool calling, kiểm tra schema và logic fallback.</span></li>
+<li><span class="t-en">Automated resume parsing, candidate–job matching, AI screening, and personalized outreach.</span><span class="t-vi" lang="vi">Tự động hóa phân tích CV, ghép ứng viên–công việc, sàng lọc bằng AI và soạn thư tiếp cận cá nhân hóa.</span></li>
+<li><span class="t-en">Two-stage hybrid retrieval: BM25 + semantic embeddings fused with Reciprocal Rank Fusion, then a LightGBM learning-to-rank reranker.</span><span class="t-vi" lang="vi">Hybrid retrieval hai giai đoạn: BM25 + semantic embedding hợp nhất bằng Reciprocal Rank Fusion, sau đó rerank bằng LightGBM learning-to-rank.</span></li>
+<li><span class="t-en">An evaluation harness (nDCG@k, MRR, faithfulness, LLM-as-judge) and observability for latency, token cost, and schema-failure rate.</span><span class="t-vi" lang="vi">Bộ đánh giá (nDCG@k, MRR, faithfulness, LLM-as-judge) và observability cho độ trễ, chi phí token, tỉ lệ lỗi schema.</span></li>
+<li><span class="t-en">PII redaction and removal of sensitive attributes to mitigate hiring bias.</span><span class="t-vi" lang="vi">Che thông tin cá nhân (PII) và loại bỏ thuộc tính nhạy cảm để giảm thiên lệch trong tuyển dụng.</span></li>
+</ul>
+</div>
+<div class="rv d4" style="flex:2 1 260px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">Design decisions</span><span class="t-vi" lang="vi">Quyết định thiết kế</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">Each fit score is grounded with evidence cited directly from the resume.</span><span class="t-vi" lang="vi">Mỗi điểm phù hợp đều kèm bằng chứng trích trực tiếp từ CV.</span></li>
+<li><span class="t-en">Expensive LLM screening runs only on top-ranked candidates, via two-stage retrieval, to reduce overall cost.</span><span class="t-vi" lang="vi">Bước sàng lọc LLM tốn kém chỉ chạy cho nhóm ứng viên xếp hạng cao nhất, nhờ retrieval hai giai đoạn, để giảm chi phí tổng thể.</span></li>
+<li><span class="t-en">Human-in-the-loop: recruiter accept / reject decisions retrain the ranker.</span><span class="t-vi" lang="vi">Human-in-the-loop: quyết định chấp nhận / từ chối của nhà tuyển dụng được dùng để huấn luyện lại bộ xếp hạng.</span></li>
+</ul>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="smart-attendance" class="pf-sec" data-snap-index="5" data-inview="{{ inview.s5 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 48px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 24px; margin-bottom:14px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span><span style="color:{{accent}}">02 /</span> <span class="t-en">Selected work</span><span class="t-vi" lang="vi">Dự án tiêu biểu</span></span><span>03 / 04</span></div>
+<article class="rv rv-s d1" style="position:relative; display:flex; flex-wrap:wrap; gap:28px 48px; padding:28px 30px 32px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.8)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid #A78BFF; border-left:1px solid #A78BFF"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid #A78BFF; border-bottom:1px solid #A78BFF"></span>
+<div class="rv rv-l d3" style="flex:1 1 230px; min-width:0">
+<div class="fd" style="font-size:60px; line-height:0.9; font-weight:700; letter-spacing:-0.04em; color:#A78BFF; text-shadow:0 0 40px rgba(167,139,255,0.45)">03</div>
+<dl style="display:grid; gap:12px; margin:20px 0 0">
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Context</span><span class="t-vi" lang="vi">Bối cảnh</span></dt><dd style="margin:4px 0 0; font-size:15px; line-height:1.45">FinOS Technology Vietnam – Sovico Group<br>2026</dd></div>
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Stack</span><span class="t-vi" lang="vi">Công nghệ</span></dt><dd style="margin:8px 0 0"><ul style="list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin:0; padding:0"><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">TypeScript</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">PostgreSQL</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Redis</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Prisma</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Google Gemini</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Docker</li></ul></dd></div>
+</dl>
+<div class="fm" style="margin-top:20px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Check-in checks</span><span class="t-vi" lang="vi">Các lớp kiểm tra check-in</span></div>
+<ol style="list-style:none; display:grid; gap:11px; margin:12px 0 0 5px; padding:2px 0; border-left:1px solid rgba(255,255,255,0.18)">
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span>GPS geofencing</span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">WiFi SSID / BSSID whitelist</span><span class="t-vi" lang="vi">Whitelist WiFi SSID / BSSID</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Mock-location detection</span><span class="t-vi" lang="vi">Phát hiện giả lập vị trí</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">VPN detection</span><span class="t-vi" lang="vi">Phát hiện VPN</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Device-integrity check</span><span class="t-vi" lang="vi">Kiểm tra toàn vẹn thiết bị</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid #A78BFF; border-radius:50%; background:#A78BFF"></span><span>Trust Score 0–100</span></li>
+</ol>
+</div>
+<div style="flex:999 1 520px; min-width:0">
+<div class="rv d2">
+<div class="fm" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase"><span style="color:#A78BFF"><span class="t-en">LLM &amp; anti-fraud</span><span class="t-vi" lang="vi">LLM &amp; chống gian lận</span></span><span style="display:inline-flex; align-items:center; gap:8px; padding:4px 10px; border:1px solid rgba(255,255,255,0.22); color:#EEF1FA"><span aria-hidden="true" style="width:6px; height:6px; border-radius:50%; background:#A78BFF; box-shadow:0 0 8px #A78BFF"></span><span class="t-en">Live in production</span><span class="t-vi" lang="vi">Đã lên production</span></span></div>
+<h3 class="fd" style="margin:12px 0 0; font-size:clamp(28px, 2.9vw, 40px); line-height:1.08; font-weight:700; letter-spacing:-0.03em">Smart Attendance</h3>
+<p style="margin:8px 0 0; max-width:760px; font-size:17px; line-height:1.5; color:#B9C0D4; text-wrap:pretty"><span class="t-en">A multi-tenant attendance platform with an LLM assistant for HR and fraud-resistant check-in.</span><span class="t-vi" lang="vi">Nền tảng chấm công đa tenant, có trợ lý LLM cho nhân sự và check-in chống gian lận.</span></p>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:24px 40px; margin-top:24px">
+<div class="rv d3" style="flex:3 1 360px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">What I built</span><span class="t-vi" lang="vi">Tôi đã xây dựng</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">A multi-tenant SaaS architecture designed to scale to 100 branches / 5,000 employees: PostgreSQL monthly partitioning, Redis caching, BullMQ background jobs, paginated and filtered APIs, and a Kubernetes-ready deployment.</span><span class="t-vi" lang="vi">Kiến trúc SaaS đa tenant, thiết kế để mở rộng tới 100 chi nhánh / 5.000 nhân viên: phân vùng PostgreSQL theo tháng, cache Redis, job nền BullMQ, API có phân trang và bộ lọc, sẵn sàng triển khai trên Kubernetes.</span></li>
+<li><span class="t-en">An LLM assistant on Google Gemini for natural-language HR queries and weekly insights, with role-scoped (RBAC) context over attendance data and schema-validated JSON streamed over SSE.</span><span class="t-vi" lang="vi">Trợ lý LLM trên Google Gemini cho truy vấn nhân sự bằng ngôn ngữ tự nhiên và insight hằng tuần, với ngữ cảnh theo phân quyền (RBAC) trên dữ liệu chấm công và JSON đã kiểm tra schema, stream qua SSE.</span></li>
+<li><span class="t-en">Anti-fraud check-in combining GPS geofencing, WiFi SSID / BSSID whitelisting, and mock-location / VPN / device-integrity detection, scored by a 0–100 Trust Score with immutable audit logs.</span><span class="t-vi" lang="vi">Check-in chống gian lận kết hợp GPS geofencing, whitelist WiFi SSID / BSSID và phát hiện giả lập vị trí / VPN / toàn vẹn thiết bị, chấm bằng Trust Score 0–100 kèm audit log bất biến.</span></li>
+</ul>
+</div>
+<div class="rv d4" style="flex:2 1 260px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">Outcome</span><span class="t-vi" lang="vi">Kết quả</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">Deployed to a live production environment with a single-command Docker setup.</span><span class="t-vi" lang="vi">Triển khai trên môi trường production thực tế, cài đặt Docker chỉ bằng một lệnh.</span></li>
+<li><span class="t-en">An end-to-end, fraud-resistant system that is ready to scale.</span><span class="t-vi" lang="vi">Hệ thống end-to-end, chống gian lận, sẵn sàng mở rộng.</span></li>
+</ul>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="ekyc" class="pf-sec" data-snap-index="6" data-inview="{{ inview.s6 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 48px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 24px; margin-bottom:14px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span><span style="color:{{accent}}">02 /</span> <span class="t-en">Selected work</span><span class="t-vi" lang="vi">Dự án tiêu biểu</span></span><span>04 / 04</span></div>
+<article class="rv rv-s d1" style="position:relative; display:flex; flex-wrap:wrap; gap:28px 48px; padding:28px 30px 32px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.8)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid {{accent}}; border-left:1px solid {{accent}}"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid {{accent}}; border-bottom:1px solid {{accent}}"></span>
+<div class="rv rv-l d3" style="flex:1 1 230px; min-width:0">
+<div class="fd" style="font-size:60px; line-height:0.9; font-weight:700; letter-spacing:-0.04em; color:{{accent}}; text-shadow:0 0 40px {{accentGlow}}">04</div>
+<dl style="display:grid; gap:12px; margin:20px 0 0">
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Context</span><span class="t-vi" lang="vi">Bối cảnh</span></dt><dd style="margin:4px 0 0; font-size:15px; line-height:1.45">FinOS Technology Vietnam – Sovico Group<br>Proof of concept</dd></div>
+<div><dt class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Stack</span><span class="t-vi" lang="vi">Công nghệ</span></dt><dd style="margin:8px 0 0"><ul style="list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin:0; padding:0"><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Python</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">PyTorch</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Hugging Face</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Docker</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Linux</li><li class="fm" style="padding:4px 8px; border:1px solid rgba(255,255,255,0.16); font-size:12px; line-height:1.4; color:#D6DBEA">Java Microservices</li></ul></dd></div>
+</dl>
+<div class="fm" style="margin-top:20px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Services</span><span class="t-vi" lang="vi">Dịch vụ</span></div>
+<ol style="list-style:none; display:grid; gap:11px; margin:12px 0 0 5px; padding:2px 0; border-left:1px solid rgba(255,255,255,0.18)">
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">OCR: Citizen ID 2021 / 2024</span><span class="t-vi" lang="vi">OCR: CCCD 2021 / Căn cước 2024</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Document quality check</span><span class="t-vi" lang="vi">Kiểm tra chất lượng giấy tờ</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:#0A0C1A"></span><span><span class="t-en">Face liveness detection</span><span class="t-vi" lang="vi">Phát hiện liveness khuôn mặt</span></span></li>
+<li class="fm" style="display:flex; align-items:flex-start; gap:12px; margin-left:-6px; font-size:12.5px; line-height:1.45; color:#D6DBEA"><span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:4px; border:1px solid {{accent}}; border-radius:50%; background:{{accent}}"></span><span><span class="t-en">gRPC to Java microservices</span><span class="t-vi" lang="vi">gRPC tới microservice Java</span></span></li>
+</ol>
+</div>
+<div style="flex:999 1 520px; min-width:0">
+<div class="rv d2">
+<div class="fm" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase"><span style="color:{{accent}}"><span class="t-en">Vision &amp; biometrics</span><span class="t-vi" lang="vi">Thị giác máy tính &amp; sinh trắc học</span></span><span style="display:inline-flex; align-items:center; gap:8px; padding:4px 10px; border:1px solid rgba(255,255,255,0.22); color:#EEF1FA"><span aria-hidden="true" style="width:6px; height:6px; border-radius:50%; background:{{accent}}; box-shadow:0 0 8px {{accent}}"></span>Proof of concept</span></div>
+<h3 class="fd" style="margin:12px 0 0; font-size:clamp(28px, 2.9vw, 40px); line-height:1.08; font-weight:700; letter-spacing:-0.03em">Enterprise eKYC Platform</h3>
+<p style="margin:8px 0 0; max-width:760px; font-size:17px; line-height:1.5; color:#B9C0D4; text-wrap:pretty"><span class="t-en">In-house OCR and liveness detection, evaluated as replacements for third-party eKYC vendors.</span><span class="t-vi" lang="vi">OCR và phát hiện liveness tự phát triển, được đánh giá để thay thế nhà cung cấp eKYC bên thứ ba.</span></p>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:24px 40px; margin-top:24px">
+<div class="rv d3" style="flex:3 1 360px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">What I built</span><span class="t-vi" lang="vi">Tôi đã xây dựng</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">A proof-of-concept in-house OCR for the Vietnam Citizen Identity Card 2021 and Citizen ID 2024, evaluated as a replacement for the incumbent third-party OCR vendor in the eKYC pipeline.</span><span class="t-vi" lang="vi">PoC OCR tự phát triển cho Căn cước công dân 2021 và thẻ Căn cước 2024, được đánh giá để thay thế nhà cung cấp OCR bên thứ ba hiện tại trong pipeline eKYC.</span></li>
+<li><span class="t-en">Prototype face liveness detection (anti-spoofing) and document quality-check models as candidate internal replacements for third-party services.</span><span class="t-vi" lang="vi">Thử nghiệm mô hình phát hiện liveness khuôn mặt (anti-spoofing) và kiểm tra chất lượng giấy tờ, làm phương án nội bộ thay cho dịch vụ bên thứ ba.</span></li>
+<li><span class="t-en">Python inference services exposed over gRPC to Java backend microservices; models validated on GPU servers (Linux) and containerized with Docker for reproducible evaluation environments.</span><span class="t-vi" lang="vi">Dịch vụ inference Python cung cấp qua gRPC cho các microservice Java; mô hình được kiểm chứng trên máy chủ GPU (Linux) và đóng gói bằng Docker để môi trường đánh giá nhất quán, tái lập được.</span></li>
+</ul>
+</div>
+<div class="rv d4" style="flex:2 1 260px; min-width:0">
+<h4 class="fm" style="margin:0; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.22); font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA"><span class="t-en">Outcome</span><span class="t-vi" lang="vi">Kết quả</span></h4>
+<ul style="display:grid; gap:8px; margin:12px 0 0; padding:0 0 0 18px; list-style:square; font-size:15.5px; line-height:1.55; color:#D6DBEA">
+<li><span class="t-en">Demonstrated the technical feasibility of replacing multiple external vendors (OCR, liveness) with in-house AI, informing the decision to reduce third-party dependency.</span><span class="t-vi" lang="vi">Chứng minh tính khả thi kỹ thuật của việc thay nhiều nhà cung cấp bên ngoài (OCR, liveness) bằng AI nội bộ, làm cơ sở cho quyết định giảm phụ thuộc bên thứ ba.</span></li>
+<li><span class="t-en">OCR, quality check, and liveness modularized into separate gRPC services, giving the platform a flexible path to integration.</span><span class="t-vi" lang="vi">Tách OCR, kiểm tra chất lượng và liveness thành các dịch vụ gRPC riêng, mở đường tích hợp linh hoạt cho nền tảng.</span></li>
+</ul>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="skills" class="pf-sec" data-snap-index="7" data-inview="{{ inview.s7 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 56px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:{{accent}}">03 / <span class="t-en">Skills &amp; tools</span><span class="t-vi" lang="vi">Kỹ năng &amp; công cụ</span></div>
+<h2 class="fd t-en rv d2" style="margin:12px 0 0; font-size:clamp(30px, 3.6vw, 52px); line-height:1.06; font-weight:700; letter-spacing:-0.03em; text-wrap:balance">The stack I work in.</h2>
+<h2 class="fd t-vi rv d2" lang="vi" style="margin:12px 0 0; font-size:clamp(28px, 3.4vw, 48px); line-height:1.16; font-weight:700; letter-spacing:-0.025em; text-wrap:balance">Công nghệ tôi sử dụng.</h2>
+<div class="rv rv-s d3" style="position:relative; margin-top:32px; padding:4px 28px; border:1px solid rgba(255,255,255,0.12); background:rgba(9,11,26,0.8)">
+<span aria-hidden="true" style="position:absolute; top:-1px; left:-1px; width:14px; height:14px; border-top:1px solid {{accent}}; border-left:1px solid {{accent}}"></span><span aria-hidden="true" style="position:absolute; right:-1px; bottom:-1px; width:14px; height:14px; border-right:1px solid {{accent}}; border-bottom:1px solid {{accent}}"></span>
+<div style="display:flex; flex-wrap:wrap; gap:8px 32px; padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.12)">
+<div class="fm" style="flex:1 1 180px; padding-top:7px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Programming</span><span class="t-vi" lang="vi">Lập trình</span></div>
+<ul style="flex:999 1 420px; min-width:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0"><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Python</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">TypeScript</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">SQL</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">HTML</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">CSS</li></ul>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:8px 32px; padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.12)">
+<div class="fm" style="flex:1 1 180px; padding-top:7px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">AI / ML &amp; LLM</div>
+<ul style="flex:999 1 420px; min-width:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0"><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">PyTorch</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Hugging Face</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">sentence-transformers</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">LightGBM</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">RAG</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">embeddings</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">hybrid retrieval</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">LLM tool calling</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">evaluation</li></ul>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:8px 32px; padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.12)">
+<div class="fm" style="flex:1 1 180px; padding-top:7px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Backend &amp; data</span><span class="t-vi" lang="vi">Backend &amp; dữ liệu</span></div>
+<ul style="flex:999 1 420px; min-width:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0"><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">FastAPI</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">NestJS</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">gRPC</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">PostgreSQL</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Redis</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Prisma</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Pandas</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">NumPy</li></ul>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:8px 32px; padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.12)">
+<div class="fm" style="flex:1 1 180px; padding-top:7px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">Infra &amp; MLOps</div>
+<ul style="flex:999 1 420px; min-width:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0"><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Docker</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Git</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Linux</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">AWS</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Langfuse</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">LiteLLM</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">OpenCV</li></ul>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:8px 32px; padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.12)">
+<div class="fm" style="flex:1 1 180px; padding-top:7px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Tools</span><span class="t-vi" lang="vi">Công cụ</span></div>
+<ul style="flex:999 1 420px; min-width:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0"><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">PowerBI</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Tableau</li><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA">Microsoft Office</li></ul>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:8px 32px; padding:16px 0">
+<div class="fm" style="flex:1 1 180px; padding-top:7px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Language</span><span class="t-vi" lang="vi">Ngoại ngữ</span></div>
+<ul style="flex:999 1 420px; min-width:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0"><li class="fm" style="padding:6px 11px; border:1px solid rgba(255,255,255,0.16); font-size:13px; line-height:1.4; color:#D6DBEA"><span class="t-en">English, Upper-Intermediate (CEFR B2)</span><span class="t-vi" lang="vi">Tiếng Anh, Upper-Intermediate (CEFR B2)</span></li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="background" class="pf-sec" data-snap-index="8" data-inview="{{ inview.s8 }}" style="position:relative; display:flex; flex-direction:column; justify-content:center; box-sizing:border-box; min-height:100%; padding:104px 0 56px">
+<div style="box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:{{accent}}">04 / <span class="t-en">Background</span><span class="t-vi" lang="vi">Hành trình</span></div>
+<h2 class="fd t-en rv d2" style="margin:12px 0 0; font-size:clamp(30px, 3.6vw, 52px); line-height:1.06; font-weight:700; letter-spacing:-0.03em; text-wrap:balance">Experience &amp; education.</h2>
+<h2 class="fd t-vi rv d2" lang="vi" style="margin:12px 0 0; font-size:clamp(28px, 3.4vw, 48px); line-height:1.16; font-weight:700; letter-spacing:-0.025em; text-wrap:balance">Kinh nghiệm &amp; học vấn.</h2>
+<ol style="list-style:none; display:grid; gap:32px; margin:36px 0 0 5px; padding:4px 0; border-left:1px solid rgba(255,255,255,0.18)">
+<li class="rv rv-l d3" style="display:flex; align-items:flex-start; gap:22px; margin-left:-6px">
+<span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:5px; border:1px solid {{accent}}; border-radius:50%; background:{{accent}}; box-shadow:0 0 12px {{accentGlow}}"></span>
+<div style="min-width:0">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">10/2025 – Present</span><span class="t-vi" lang="vi">10/2025 – Hiện tại</span></div>
+<div class="fd" style="margin-top:6px; font-size:22px; line-height:1.25; font-weight:700; letter-spacing:-0.015em">AI Engineer</div>
+<div style="margin-top:2px; font-size:17px">FinOS Technology Vietnam – Sovico Group · <span class="t-en">Ho Chi Minh City</span><span class="t-vi" lang="vi">TP. Hồ Chí Minh</span></div>
+<div style="margin-top:6px; color:#B9C0D4"><span class="t-en">Guardian Bus, Smart Attendance, and the Enterprise eKYC proof of concept.</span><span class="t-vi" lang="vi">Guardian Bus, Smart Attendance và PoC Enterprise eKYC.</span></div>
+</div>
+</li>
+<li class="rv rv-l d4" style="display:flex; align-items:flex-start; gap:22px; margin-left:-6px">
+<span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:5px; border:1px solid {{accent}}; border-radius:50%; background:#05060F"></span>
+<div style="min-width:0">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">10/2020 – 12/2024</div>
+<div class="fd" style="margin-top:6px; font-size:22px; line-height:1.25; font-weight:700; letter-spacing:-0.015em"><span class="t-en">Bachelor’s Degree in Information Technology</span><span class="t-vi" lang="vi">Cử nhân Công nghệ Thông tin</span></div>
+<div style="margin-top:2px; font-size:17px"><span class="t-en">VNUHCM – University of Science · Ho Chi Minh City</span><span class="t-vi" lang="vi">Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM · TP. Hồ Chí Minh</span></div>
+<div style="margin-top:6px; max-width:760px; color:#B9C0D4"><span class="t-en">Coursework: Machine Learning, Deep Learning, Artificial Intelligence, Natural Language Processing, Probability and Statistics.</span><span class="t-vi" lang="vi">Môn học liên quan: Machine Learning, Deep Learning, Trí tuệ nhân tạo, Xử lý ngôn ngữ tự nhiên, Xác suất thống kê.</span></div>
+</div>
+</li>
+<li class="rv rv-l d5" style="display:flex; align-items:flex-start; gap:22px; margin-left:-6px">
+<span aria-hidden="true" style="flex:none; width:9px; height:9px; margin-top:5px; border:1px solid #A78BFF; border-radius:50%; background:#05060F"></span>
+<div style="min-width:0">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Graduation thesis</span><span class="t-vi" lang="vi">Khóa luận tốt nghiệp</span></div>
+<div class="fd" style="margin-top:8px; max-width:760px; font-size:clamp(22px, 2vw, 28px); line-height:1.2; font-weight:600; letter-spacing:-0.02em; text-wrap:balance">Determining and erasing knowledge neurons in Transformer model</div>
+</div>
+</li>
+</ol>
+</div>
+</section>
+
+<section id="contact" class="pf-sec" data-snap-index="9" data-inview="{{ inview.s9 }}" style="position:relative; display:flex; flex-direction:column; box-sizing:border-box; min-height:100%; padding:104px 0 0">
+<div style="display:flex; flex:1 0 auto; flex-direction:column; justify-content:center; box-sizing:border-box; width:100%; max-width:1352px; margin:0 auto; padding:0 clamp(20px, 4vw, 56px)">
+<div class="fm rv d1" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:{{accent}}">05 / <span class="t-en">Contact</span><span class="t-vi" lang="vi">Liên hệ</span></div>
+<h2 class="fd t-en rv d2" style="margin:12px 0 0; font-size:clamp(34px, 5vw, 72px); line-height:1.02; font-weight:700; letter-spacing:-0.035em; text-wrap:balance">Hiring for applied AI? <span style="color:{{accent}}; text-shadow:0 0 36px {{accentGlow}}">Let’s talk.</span></h2>
+<h2 class="fd t-vi rv d2" lang="vi" style="margin:12px 0 0; font-size:clamp(32px, 4.6vw, 66px); line-height:1.14; font-weight:700; letter-spacing:-0.03em; text-wrap:balance">Đang tuyển AI Engineer? <span style="color:{{accent}}; text-shadow:0 0 36px {{accentGlow}}">Hãy liên hệ với tôi.</span></h2>
+<div class="rv d3" style="display:flex; flex-wrap:wrap; margin-top:32px">
+<a href="mailto:thphuc27.working@gmail.com" class="fm" style="display:flex; align-items:center; gap:10px; min-height:52px; padding:0 24px; border-radius:3px; background:{{accent}}; box-shadow:0 0 28px {{accentGlow}}; color:#05060F; font-size:13px; font-weight:500; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none"><span class="t-en">Email me</span><span class="t-vi" lang="vi">Gửi email</span><svg aria-hidden="true" width="14" height="14" sc-camel-view-box="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h10M8 3l4 4-4 4"></path></svg></a>
+</div>
+<div class="rv d4" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap:1px; margin-top:44px; border:1px solid rgba(255,255,255,0.12); background:rgba(255,255,255,0.12)">
+<div style="padding:18px 22px 12px; background:#090B1A">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">Email</div>
+<a href="mailto:thphuc27.working@gmail.com" class="fm" style="display:flex; align-items:center; min-height:44px; font-size:14px; overflow-wrap:anywhere; color:#EEF1FA">thphuc27.working@gmail.com</a>
+</div>
+<div style="padding:18px 22px 12px; background:#090B1A">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0"><span class="t-en">Phone</span><span class="t-vi" lang="vi">Điện thoại</span></div>
+<a href="tel:+84931822349" class="fm" style="display:flex; align-items:center; min-height:44px; font-size:14px; color:#EEF1FA">+84 931 822 349</a>
+</div>
+<div style="padding:18px 22px 12px; background:#090B1A">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">LinkedIn</div>
+<a href="https://www.linkedin.com/in/phuc273/" class="fm" style="display:flex; align-items:center; min-height:44px; font-size:14px; overflow-wrap:anywhere; color:#EEF1FA">linkedin.com/in/phuc273</a>
+</div>
+<div style="padding:18px 22px 12px; background:#090B1A">
+<div class="fm" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#8D96B0">GitHub</div>
+<a href="https://github.com/thphuc273" class="fm" style="display:flex; align-items:center; min-height:44px; font-size:14px; overflow-wrap:anywhere; color:#EEF1FA">github.com/thphuc273</a>
+</div>
+</div>
+</div>
+<footer class="fm" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:4px 24px; box-sizing:border-box; width:100%; max-width:1352px; margin:48px auto 0; padding:12px clamp(20px, 4vw, 56px) 28px; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#B9C0D4">
+<span>© 2026 Nguyen Thien Phuc</span>
+<button type="button" sc-camel-on-click="{{ go.s0 }}" class="fm" style="display:flex; align-items:center; gap:6px; min-height:44px; padding:0; border:0; background:transparent; font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#EEF1FA; cursor:pointer"><span class="t-en">Back to top</span><span class="t-vi" lang="vi">Về đầu trang</span><svg aria-hidden="true" width="14" height="14" sc-camel-view-box="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12V2M3 6l4-4 4 4"></path></svg></button>
+</footer>
+</section>
+
+</div>
+
+<header style="position:absolute; top:0; right:0; left:0; z-index:5; background:rgba(5,6,15,0.72); backdrop-filter:blur(14px); border-bottom:1px solid rgba(255,255,255,0.10)">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:8px 16px; box-sizing:border-box; max-width:1352px; margin:0 auto; padding:14px clamp(20px, 4vw, 56px)">
+<a href="#top" sc-camel-on-click="{{ go.s0 }}" class="fd" style="display:flex; align-items:center; gap:12px; min-height:44px; font-size:19px; font-weight:700; letter-spacing:-0.01em; text-decoration:none; white-space:nowrap; color:#EEF1FA"><svg aria-hidden="true" width="22" height="22" sc-camel-view-box="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="4"></circle><ellipse cx="11" cy="11" rx="10" ry="4.2" transform="rotate(-28 11 11)"></ellipse></svg>Nguyen Thien Phuc</a>
+<nav aria-label="Primary" style="display:flex; align-items:center; gap:0 28px">
+<div class="pf-navlinks" style="display:flex; align-items:center; gap:0 28px">
+<a href="#work" sc-camel-on-click="{{ go.s2 }}" aria-current="{{ nav.work }}" class="fm pf-navlink" style="display:flex; align-items:center; min-height:44px; font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none"><span class="t-en">Work</span><span class="t-vi" lang="vi">Dự án</span></a>
+<a href="#skills" sc-camel-on-click="{{ go.s7 }}" aria-current="{{ nav.skills }}" class="fm pf-navlink" style="display:flex; align-items:center; min-height:44px; font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none"><span class="t-en">Skills</span><span class="t-vi" lang="vi">Kỹ năng</span></a>
+<a href="#background" sc-camel-on-click="{{ go.s8 }}" aria-current="{{ nav.background }}" class="fm pf-navlink" style="display:flex; align-items:center; min-height:44px; font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none"><span class="t-en">Background</span><span class="t-vi" lang="vi">Học vấn</span></a>
+<a href="#contact" sc-camel-on-click="{{ go.s9 }}" aria-current="{{ nav.contact }}" class="fm pf-navlink" style="display:flex; align-items:center; min-height:44px; font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none"><span class="t-en">Contact</span><span class="t-vi" lang="vi">Liên hệ</span></a>
+</div>
+<div style="display:flex; gap:2px; padding:2px; border:1px solid rgba(255,255,255,0.3); border-radius:4px">
+<button type="button" class="fm lang-en" sc-camel-on-click="{{ setEn }}" aria-pressed="{{ isEn }}" aria-label="English" style="min-width:52px; min-height:44px; border:0; border-radius:2px; font-size:12.5px; font-weight:500; letter-spacing:0.08em; cursor:pointer">EN</button>
+<button type="button" class="fm lang-vi" sc-camel-on-click="{{ setVi }}" aria-pressed="{{ isVi }}" aria-label="Tiếng Việt" style="min-width:52px; min-height:44px; border:0; border-radius:2px; font-size:12.5px; font-weight:500; letter-spacing:0.08em; cursor:pointer">VI</button>
+</div>
+</nav>
+</div>
+<div aria-hidden="true" class="pf-progress" style="position:absolute; right:0; bottom:-1px; left:0; height:2px; background:{{accent}}; box-shadow:0 0 12px {{accentGlow}}"></div>
+</header>
+
+<nav aria-label="{{ dotsLabel }}" class="pf-dots" style="position:absolute; top:50%; right:12px; z-index:6; flex-direction:column; align-items:center; transform:translateY(-50%)">
+<div class="fm" style="margin-bottom:8px; font-size:11px; letter-spacing:0.08em; color:#8D96B0">{{ counter }}</div>
+<sc-for list="{{ dots }}" as="d" hint-placeholder-count="10">
+<button type="button" class="pf-dot" data-on="{{ d.on }}" aria-label="{{ d.label }}" aria-current="{{ d.on }}" sc-camel-on-click="{{ d.go }}"><span class="fm pf-dot-label">{{ d.label }}</span><span class="pf-dot-pip" aria-hidden="true" style="background-color:{{ d.fill }}; border-color:{{ d.stroke }}; box-shadow:{{ d.glow }}"></span></button>
+</sc-for>
+</nav>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#5CE1FF&quot;,&quot;options&quot;:[&quot;#5CE1FF&quot;,&quot;#7CF5B5&quot;,&quot;#FFC46B&quot;,&quot;#FF9EC4&quot;]},&quot;scrollMode&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;Snap to sections&quot;,&quot;options&quot;:[&quot;Snap to sections&quot;,&quot;Free scroll&quot;]},&quot;language&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;English&quot;,&quot;options&quot;:[&quot;English&quot;,&quot;Tiếng Việt&quot;]},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:900}}">
+class Component extends DCLogic {
+  state = { lang: null, pickedFor: null, active: 0, inview: [true, false, false, false, false, false, false, false, false, false] };
+
+  lastKey = '0:1000000000';
+  raf = 0;
+  mountRaf = 0;
+  scroller = null;
+
+  go = (() => {
+    const handlers = {};
+    for (let i = 0; i < 10; i++) {
+      handlers['s' + i] = (e) => this.goTo(i, e);
+    }
+    return handlers;
+  })();
+
+  scrollerRef = (el) => {
+    if (el) this.scroller = el;
+  };
+
+  onScroll = (e) => {
+    const sc = e && e.currentTarget;
+    if (!sc) return;
+    this.scroller = sc;
+    if (this.raf) return;
+    this.raf = requestAnimationFrame(() => {
+      this.raf = 0;
+      this.measure(sc);
+    });
+  };
+
+  componentDidMount() {
+    this.mountRaf = requestAnimationFrame(() => {
+      this.mountRaf = 0;
+      if (this.scroller) this.measure(this.scroller);
+    });
+  }
+
+  componentWillUnmount() {
+    if (this.raf) cancelAnimationFrame(this.raf);
+    if (this.mountRaf) cancelAnimationFrame(this.mountRaf);
+  }
+
+  findScroller(e) {
+    if (this.scroller && this.scroller.isConnected) return this.scroller;
+    const t = e && e.currentTarget;
+    const root = t && t.closest ? t.closest('[data-pf-root]') : null;
+    const sc = root ? root.querySelector('[data-pf-scroller]') : null;
+    if (sc) this.scroller = sc;
+    return sc;
+  }
+
+  goTo(i, e) {
+    if (e && e.preventDefault) e.preventDefault();
+    const sc = this.findScroller(e);
+    if (!sc) return;
+    const target = sc.querySelector('[data-snap-index="' + i + '"]');
+    if (!target) return;
+    let reduce = false;
+    try {
+      reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    } catch (err) {
+      reduce = false;
+    }
+    sc.scrollTo({ top: target.offsetTop, behavior: reduce ? 'auto' : 'smooth' });
+  }
+
+  measure(sc) {
+    const h = sc.clientHeight || 1;
+    const top = sc.scrollTop;
+    const max = Math.max(1, sc.scrollHeight - h);
+    const progress = Math.min(1, Math.max(0, top / max));
+    const root = sc.closest ? sc.closest('[data-pf-root]') : null;
+    if (root) root.style.setProperty('--pf-scroll', progress.toFixed(4));
+    const secs = sc.querySelectorAll('[data-snap-index]');
+    let active = 0;
+    const inview = [];
+    for (let i = 0; i < secs.length; i++) {
+      const st = secs[i].offsetTop;
+      const sb = st + secs[i].offsetHeight;
+      if (st <= top + h * 0.45) active = i;
+      const visible = Math.min(sb, top + h) - Math.max(st, top);
+      inview.push(visible > h * 0.22);
+    }
+    const key = active + ':' + inview.map((v) => (v ? '1' : '0')).join('');
+    if (key !== this.lastKey) {
+      this.lastKey = key;
+      this.setState({ active: active, inview: inview });
+    }
+  }
+
+  rgba(hex, alpha) {
+    let h = String(hex || '').trim().replace('#', '');
+    if (h.length === 3) h = h.split('').map((c) => c + c).join('');
+    if (!/^[0-9a-fA-F]{6}$/.test(h)) h = '5CE1FF';
+    const n = parseInt(h, 16);
+    return 'rgba(' + (n >> 16) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + alpha + ')';
+  }
+
+  renderVals() {
+    const st = this.state || {};
+    const base = (this.props.language ?? 'English') === 'Tiếng Việt' ? 'vi' : 'en';
+    const picked = st.pickedFor === base ? st.lang : null;
+    const lang = picked ?? base;
+    const vi = lang === 'vi';
+    const accent = this.props.accent ?? '#5CE1FF';
+    const active = st.active || 0;
+    const iv = st.inview || [];
+    const inview = {};
+    for (let i = 0; i < 10; i++) inview['s' + i] = iv[i] ? 'true' : 'false';
+    const labels = vi
+      ? ['Giới thiệu', 'Chuyên môn', 'Dự án tiêu biểu', 'Guardian Bus', 'HireFlow', 'Smart Attendance', 'eKYC Platform', 'Kỹ năng', 'Hành trình', 'Liên hệ']
+      : ['Intro', 'What I do', 'Selected work', 'Guardian Bus', 'HireFlow', 'Smart Attendance', 'eKYC Platform', 'Skills', 'Background', 'Contact'];
+    const dots = labels.map((label, i) => {
+      const on = i === active;
+      return {
+        label: label,
+        on: on ? 'true' : 'false',
+        go: this.go['s' + i],
+        fill: on ? accent : 'transparent',
+        stroke: on ? accent : 'rgba(255,255,255,0.45)',
+        glow: on ? '0 0 12px ' + accent : 'none'
+      };
+    });
+    const pad = (n) => (n < 10 ? '0' : '') + n;
+    return {
+      lang: lang,
+      isEn: !vi,
+      isVi: vi,
+      accent: accent,
+      accentSoft: this.rgba(accent, 0.12),
+      accentLine: this.rgba(accent, 0.45),
+      accentGlow: this.rgba(accent, 0.45),
+      scrollMode: (this.props.scrollMode ?? 'Snap to sections') === 'Free scroll' ? 'free' : 'snap',
+      inview: inview,
+      dots: dots,
+      dotsLabel: vi ? 'Các phần của trang' : 'Page sections',
+      counter: pad(active + 1) + ' / ' + pad(labels.length),
+      nav: {
+        work: active >= 2 && active <= 6 ? 'true' : 'false',
+        skills: active === 7 ? 'true' : 'false',
+        background: active === 8 ? 'true' : 'false',
+        contact: active === 9 ? 'true' : 'false'
+      },
+      go: this.go,
+      onScroll: this.onScroll,
+      scrollerRef: this.scrollerRef,
+      setEn: () => this.setState({ lang: 'en', pickedFor: base }),
+      setVi: () => this.setState({ lang: 'vi', pickedFor: base })
+    };
+  }
+}
+</script>
+
+
+</body></html>
