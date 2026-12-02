@@ -305,7 +305,13 @@ to{transform:rotate(360deg)}
 }
 @media (max-width:760px){
 .pf-navlinks{display:none !important}
+nav[aria-label="Primary"]{gap:0 14px !important}
 [data-scrollmode="snap"] .pf-scroller{scroll-snap-type:y proximity}
+}
+@media (max-width:440px){
+header a[href="#top"]{gap:8px !important; font-size:16px !important}
+nav[aria-label="Primary"]{gap:0 12px !important}
+header .lang-en,header .lang-vi{min-width:40px !important}
 }
 @media (max-height:680px){
 [data-scrollmode="snap"] .pf-scroller{scroll-snap-type:y proximity}
@@ -779,6 +785,7 @@ to{transform:rotate(360deg)}
 <a href="#background" sc-camel-on-click="{{ go.s8 }}" aria-current="{{ nav.background }}" class="fm pf-navlink" style="display:flex; align-items:center; min-height:44px; font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none"><span class="t-en">Background</span><span class="t-vi" lang="vi">Học vấn</span></a>
 <a href="#contact" sc-camel-on-click="{{ go.s9 }}" aria-current="{{ nav.contact }}" class="fm pf-navlink" style="display:flex; align-items:center; min-height:44px; font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none"><span class="t-en">Contact</span><span class="t-vi" lang="vi">Liên hệ</span></a>
 </div>
+<a href="/blog/" class="fm pf-navlink" style="display:flex; align-items:center; min-height:44px; font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none">Blog</a>
 <div style="display:flex; gap:2px; padding:2px; border:1px solid rgba(255,255,255,0.3); border-radius:4px">
 <button type="button" class="fm lang-en" sc-camel-on-click="{{ setEn }}" aria-pressed="{{ isEn }}" aria-label="English" style="min-width:52px; min-height:44px; border:0; border-radius:2px; font-size:12.5px; font-weight:500; letter-spacing:0.08em; cursor:pointer">EN</button>
 <button type="button" class="fm lang-vi" sc-camel-on-click="{{ setVi }}" aria-pressed="{{ isVi }}" aria-label="Tiếng Việt" style="min-width:52px; min-height:44px; border:0; border-radius:2px; font-size:12.5px; font-weight:500; letter-spacing:0.08em; cursor:pointer">VI</button>

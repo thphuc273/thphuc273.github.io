@@ -1,0 +1,12 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand fd" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/favicon-ai-sparkle.svg' | relative_url }}" width="24" height="24" alt="">
+      {{ site.title }}
+    </a>
+    <nav class="fm header-nav" aria-label="Primary">
+      <a href="{{ '/' | relative_url }}">Portfolio</a>
+      <a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog/' %}aria-current="page"{% endif %}>Blog</a>
+    </nav>
+  </div>
+</header>

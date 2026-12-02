@@ -1,0 +1,40 @@
+# Jekyll config for the blog. GitHub Pages builds this natively (Jekyll 3.x).
+# index.html has no front matter, so Jekyll copies the portfolio verbatim.
+title: Nguyen Thien Phuc
+description: Notes on applied AI, computer vision, OCR, retrieval and LLM pipelines.
+author: Nguyen Thien Phuc
+url: https://phucnguyenai.com
+baseurl: ""
+lang: vi
+timezone: Asia/Ho_Chi_Minh
+
+permalink: /blog/:title/
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - docker-compose.yml
+
+# Own layouts only; skip the default Pages theme assets.
+theme: null
